@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global defaults */
+html,
+body {
+  @apply scroll-smooth bg-soft text-primary dark:bg-darkbg dark:text-darktext ;
+}
+
+/* Typography */
+h1, h2, h3, h4 {
+  @apply font-semibold tracking-tight;
+}
+
+p {
+  @apply leading-relaxed text-gray-700 dark:text-gray-300;
+}
+
+/* Section spacing */
+section {
+  @apply py-20;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply inline-block px-6 py-3 rounded-full font-semibold text-white bg-teal hover:bg-coral transition;
+}
+
+/* Header styling */
+header {
+  @apply bg-white dark:bg-darkbg text-primary dark:text-darktext shadow-sm fixed top-0 w-full z-50;
+}
+
+/* Animations */
+.fade-in-up {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
